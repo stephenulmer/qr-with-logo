@@ -1,0 +1,9 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Lastname;Firstname;;;
+FN:Firstname Lastname
+ORG:Company Name;My Department
+TITLE:vCard Wrangler
+EMAIL:firstname.lastname@example.com
+TEL;type=CELL:800-555-1212
+END:VCARD
